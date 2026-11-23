@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-11-22T15:45:41.425766+00:00",
+  "fetched_at": "2026-11-23T19:35:52.199088+00:00",
   "source": "Bexar County Clerk \u2013 bexar.tx.publicsearch.us",
   "county": "Bexar County, TX (San Antonio)",
   "date_range": {
-    "from": "2026-11-15",
-    "to": "2026-11-22"
+    "from": "2026-11-16",
+    "to": "2026-11-23"
   },
   "total": 0,
   "with_address": 0,
